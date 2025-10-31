@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <title>cart</title>
+</head>
+
+<body>
+    <header class="header">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i> UrbanBite</a>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="review.html">Review</a>
+            <a href="order.html">order</a>
+            <a href="book.html">book</a>
+            <a href="donate.html">donate</a>
+            <button id='login-btn' onclick="popup('login-popup')">Login</button>
+                        <button id='register-btn' onclick="popup('register-popup')">register</button>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            
+            <a href="#" class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"  href="mycart.html"><sup></sup></a>
+
+        </div>
+    </header>
+    <!-- register and login popup -->
+    <div class="popup-container" id="login-popup">
+        <div class="popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER LOGIN</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('login-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="E-mail or Username" class="int-text" name="email_username">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+                <button type="submit" id="login-btn" name="login">LOGIN</button>
+            </form>
+        </div>
+    </div>
+    <!-- reg -->
+    <div class="popup-container" id="register-popup">
+        <div class="register popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER REGISTRATION</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('register-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="Enter Full_name" class="int-text" name="full_name">
+                </div>
+                <div>
+                    <input type="text" placeholder="Username" class="int-text" name="username">
+                </div>
+                <div>
+                    <input type="email" placeholder="E-mail" class="int-text" name="email">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+
+                <button type="submit" id="register-btn" name="register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <!-- header section  end-->
+    <!-- search form-->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+    <!-- cartpage -->
+    <div class="container">
+        <div class="row">
+            <div class="heading">
+                <h1>MY CART</h1>
+            </div>
+            <div class="cart-box">
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th scope="col">Serial No</th>
+                            <th scope="col">Item Name</th>
+                            <th scope="col">Item Price</th>
+                            <th scope="col">Quantity</th>
+                            <th scope="col">Total</th>
+                            <th scope="col"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+
+                                <tr>
+                                <td>sr</td>
+                                <td>value[Item_Name]</td>
+                                <td>value[price]<input type='hidden' class='iprice' value='$value[price]'></td>
+                                <td><input class='text-center iquentity' type='number' value='$value[Quentity]' min='1' max='10'></td>
+                                <td class='subTotal'></td>
+                                <td>
+                                <form >
+                                <button name='removeitem'>REMOVE<button>
+                                <input type='hidden' name='Item_Name' value='$value[Item_Name]'>
+                                </form>
+                                </td>
+                                </tr>
+                    </tbody>
+                </table>
+                <div>
+                    <div class="cart-price">
+                        <h4>Grand Total: $</h4>
+
+
+                        <form class="cart-total" action="">
+                            <input type="radio">
+                            <label for="">Online payement</label>
+                            <button class="btn">Make purchase</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js">
+        // var gt=0;
+        var iprice = document.getElementsByClassName('iprice');
+        var iquentity = document.getElementsByClassName('iquentity');
+        var itotal = document.getElementsByClassName('itotal');
+        function subtotal()
+        {
+            for (i = 0; i < iprice.length; i++) {
+                itotal[i].innerText = (iprice[i].value) * (iquentity[i].value);
+            }
+        }
+        subtotal();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- header section  -->
+    <header class="header">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i>UrbanBite</a>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a href="about.html">About</a>
+            <a class="active" href="menu.html">Menu</a>
+            <a href="review.html">Review</a>
+            <a href="order.html">order</a>
+            <a href="book.html">book</a>
+            <a href="donate.html">donate</a>
+            <button id='login-btn' onclick="popup('login-popup')">Login</button>
+                        <button id='register-btn' onclick="popup('register-popup')">register</button>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            
+            <a href="#" class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"  href="mycart.html"><sup></sup></a>
+
+        </div>
+    </header>
+    <div class="popup-container" id="login-popup">
+        <div class="popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER LOGIN</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('login-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="E-mail or Username" class="int-text" name="email_username">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+                <button type="submit" id="login-btn" name="login">LOGIN</button>
+            </form>
+        </div>
+    </div>
+    <!-- reg -->
+    <div class="popup-container" id="register-popup">
+        <div class="register popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER REGISTRATION</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('register-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="Enter Full_name" class="int-text" name="full_name">
+                </div>
+                <div>
+                    <input type="text" placeholder="Username" class="int-text" name="username">
+                </div>
+                <div>
+                    <input type="email" placeholder="E-mail" class="int-text" name="email">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+
+                <button type="submit" id="register-btn" name="register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <!-- header section  end-->
+    <!-- search form-->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+    <!-- search form end-->
+    <section class="home" id="home">
+        <div class="swiper mySwiper home-slider">
+            <div class="swiper-wrapper wrapper">
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special dinner</span>
+                        <h3>Beef Wellington</h3>
+                        <p>
+                            Indulge in our exquisite Beef Wellington, featuring tender beef fillet coated with mushroom
+                            duxelles, wrapped in flaky puff pastry, and baked to perfection. Served with rich red wine
+                            jus and seasonal vegetables for a luxurious dining experience.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES/restorent/h1.jpeg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special lunch</span>
+                        <h3>Ploughman's</h3>
+                        <p>Treat yourself to our authentic Ploughman's Lunch, a delightful assortment of aged cheddar,
+                            crusty bread, pickles, apples, and your choice of cold cuts or pâté. Perfect for a
+                            satisfying lunch or light dinner.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\lunch\Ploughman's Lunch.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our speshel breakfast</span>
+                        <h3>sausages</h3>
+                        <p>Savor our delectable sausages, crafted with premium cuts of meat and seasoned to perfection.
+                            Whether served as a hearty breakfast with eggs and toast or in a comforting dinner
+                            casserole, our sausages promise pure satisfaction.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\sausages.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <section class="menu" id="menu">
+        <h3 class="sub-heading">our menu</h3>
+        <h1 class="heading">today's speciality</h1>
+        <div class="box-container">
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\baked beans.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>baked beans</h3>
+                        <p>Savor our classic baked beans, slow-cooked in a rich tomato sauce with a hint of smokiness,
+                            served with freshly baked bread for a comforting and hearty meal.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="baked beans">
+                        <input type="hidden" name="price" value="3.99">
+                        <span class="price">$ 3.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\black pudding.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>black pudding</h3>
+                        <p>Indulge in our traditional Black Pudding, pan-fried to perfection and served with caramelized
+                            onions, crispy potatoes, and a rich mustard sauce—an authentic taste of British culinary
+                            heritage.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="black pudding">
+                        <input type="hidden" name="price" value="13.99">
+                        <span class="price">$ 13.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\eggs (fried, scrambled, or poached).jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>eggs</h3>
+                        <p>Experience the perfect breakfast at our restaurant with your choice of eggs—fried, scrambled,
+                            or poached—served with crispy bacon, freshly baked bread, and a side of sautéed mushrooms
+                        </p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="eggs">
+                        <input type="hidden" name="price" value="15.99">
+                        <span class="price">$ 15.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\lunch\Cornish Pasty.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Cornish Pasty</h3>
+                        <p>
+                            Indulge in our authentic Cornish Pasty, a savory delight filled with seasoned beef,
+                            potatoes, onions, and swede, wrapped in flaky, golden pastry. Experience a taste of Cornwall
+                            with every hearty bite.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Cornish Pasty">
+                        <input type="hidden" name="price" value="10.99">
+                        <span class="price">$ 10.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\lunch\Fish and Chips.jpeg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Fish and Chips</h3>
+                        <p>Enjoy our classic Fish and Chips, featuring tender, flaky cod enveloped in crispy golden
+                            batter, served alongside chunky, perfectly cooked chips. A quintessential British dish that
+                            promises pure satisfaction with every bite.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Fish and Chips">
+                        <input type="hidden" name="price" value="16.99">
+                        <span class="price">$ 16.99</span>
+                    </div>
+                </div>
+            </form>
+            <form>
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\lunch\Ploughman's Lunch.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Ploughman's</h3>
+                        <p>Discover the traditional flavors of our Ploughman's Lunch, showcasing a selection of fine
+                            cheeses, artisan bread, pickles, crisp apple slices, and your choice of cold cuts. A hearty,
+                            rustic meal to savor with every bite.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Ploughman">
+                        <input type="hidden" name="price" value="18.99">
+                        <span class="price">$ 18.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Soups\Leek and Potato Soup.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Potato Soup</h3>
+                        <p>
+                            Delight in our comforting Potato Soup, crafted with creamy potatoes, savory onions, and a
+                            hint of garlic, simmered to perfection. Served hot with a side of freshly baked bread, it's
+                            a cozy treat for any occasion.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Potato Soup">
+                        <input type="hidden" name="price" value="9.99">
+                        <span class="price">$ 9.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Soups\Scotch Broth.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Scotch Broth</h3>
+                        <p>Enjoy our hearty Scotch Broth, a wholesome blend of tender lamb, barley, root vegetables, and
+                            savory herbs, simmered to perfection. Served piping hot with crusty bread, it's a comforting
+                            taste of Scottish tradition.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Scotch Broth">
+                        <input type="hidden" name="price" value="7.99">
+                        <span class="price">$ 7.99</span>
+                    </div>
+                </div>
+            </form>
+            <form>
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Soups\Tomato and Basil Soup.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Tomato and Basil Soup</h3>
+                        <p>Experience the vibrant flavors of our Tomato and Basil Soup, made with ripe tomatoes and
+                            fresh basil, blended to creamy perfection. Served hot with a drizzle of olive oil and a side
+                            of artisanal bread.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Tomato and Basil Soup">
+                        <input type="hidden" name="price" value="10.99">
+                        <span class="price">$ 10.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\toast or fried bread.jpeg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>toast or fried bread</h3>
+                        <p>ndulge in our crispy, golden toast and perfectly fried bread, crafted with premium
+                            ingredients
+                            and
+                            culinary expertise for an unforgettable taste experience. Each bite delivers a delightful
+                            crunch,
+                            complemented by rich, savory flavors that make every meal memorable.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="toast or fried bread">
+                        <input type="hidden" name="price" value="7.99">
+                        <span class="price">$ 7.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\IngredientsBacon.jpg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>IngredientsBacon</h3>
+                        <p>Whether enjoyed on its own or enhancing a gourmet creation, our bacon elevates every bite
+                            with
+                            its rich
+                            taste and irresistible aroma. Sourced from trusted farms, it reflects our commitment to
+                            quality
+                            and
+                            excellence. Savor the difference with each delicious strip.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="IngredientsBacon">
+                        <input type="hidden" name="price" value="9.99">
+                        <span class="price">$ 9.99</span>
+                    </div>
+                </div>
+            </form>
+            <form >
+
+                <div class="box">
+                    <div class="image">
+                        <img src="IMAGES/restorent/h2.jpeg" alt="">
+                        <a href="#" class="fas fa-heart"></a>
+                    </div>
+                    <div class="content">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <h3>Chicken Tikka Masala</h3>
+                        <p>Each bite delivers a burst of flavor that transports your taste buds to culinary bliss.
+                            Perfectly
+                            paired
+                            with warm, fluffy naan or fragrant basmati rice, this dish is a crowd favorite that promises
+                            an
+                            unforgettable dining experience.</p>
+                        <button type="submit" name="add-to-cart" class="btn">Add to cart</button>
+                        <input type="hidden" name="Item_Name" value="Chicken Tikka Masala">
+                        <input type="hidden" name="price" value="16.99">
+                        <span class="price">$ 16.99</span>
+                    </div>
+                </div>
+            </form>
+
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Links</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>home</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>dishes</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>about</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>menu</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>review</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>order</a>
+            </div>
+            <div class="box">
+                <h3>Our Services</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>Roasted turkey</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Southern Fried Chicken</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Lobster</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>diagosis</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crayfish as food</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crab cake</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"><i class="fas fa-phone"></i>+country code 1234567890</a>
+                <a href="#"><i class="fas fa-phone"></i>+country code 0987654321</a>
+                <a href="#"><i class="fas fa-envelope"></i>xyz@gmail.com </a>
+                <a href="#"><i class="fas fa-map-maker-alt"></i>city,country - pin code</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"> <i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"> <i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"> <i class="fab fa-instagram"></i>instagram</a>
+            </div>
+
+        </div>
+        <div class="credit">created by <span>User name</span></div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

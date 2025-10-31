@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+    <!-- header section  -->
+    <header class="header">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i> UrbanBite</a>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a class="active" href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="review.html">Review</a>
+            <a href="order.html">order</a>
+            <a href="book.html">book</a>
+            <a href="donate.html">donate</a>
+            <button id='login-btn' onclick="popup('login-popup')">Login</button>
+                        <button id='register-btn' onclick="popup('register-popup')">register</button>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            
+            <a href="#" class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"  href="mycart.html"><sup></sup></a>
+
+        </div>
+    </header>
+    <div class="popup-container" id="login-popup">
+        <div class="popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER LOGIN</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('login-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="E-mail or Username" class="int-text" name="email_username">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+                <button type="submit" id="login-btn" name="login">LOGIN</button>
+            </form>
+        </div>
+    </div>
+    <!-- reg -->
+    <div class="popup-container" id="register-popup">
+        <div class="register popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER REGISTRATION</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('register-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="Enter Full_name" class="int-text" name="full_name">
+                </div>
+                <div>
+                    <input type="text" placeholder="Username" class="int-text" name="username">
+                </div>
+                <div>
+                    <input type="email" placeholder="E-mail" class="int-text" name="email">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+
+                <button type="submit" id="register-btn" name="register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <!-- header section  end-->
+    <!-- search form-->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+    <!-- search form end-->
+    <!-- home page-->
+    <section class="home" id="home">
+        <div class="swiper mySwiper home-slider">
+            <div class="swiper-wrapper wrapper">
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our dinner with speshel place</span>
+                        <h3>Design and Interior</h3>
+                        <p>Our restaurant is designed to provide a comfortable and inviting atmosphere where you can
+                            relax and enjoy your meal. Whether you are dining with family, friends, or colleagues, our
+                            attentive staff is here to ensure you have a memorable experience. From the elegant décor to
+                            the soothing background music, every detail is thoughtfully curated to enhance your dining
+                            experience.</p>
+                        <a href="book.html" class="btn">Book Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\restorent\r6.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special occasions</span>
+                        <h3>services for events</h3>
+                        <p>Let restorent be a part of your special occasions. We offer catering services for events of
+                            all sizes, from intimate gatherings to grand celebrations. Our team will work with you to
+                            create a customized menu that reflects your taste and style, making your event truly unique.
+                        </p>
+                        <a href="book.html" class="btn">Book Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\restorent\r9.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our speshel breakfast</span>
+                        <h3>sausages</h3>
+                        <p>Savor our delectable sausages, crafted with premium cuts of meat and seasoned to perfection.
+                            Whether served as a hearty breakfast with eggs and toast or in a comforting dinner
+                            casserole, our sausages promise pure satisfaction.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\sausages.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h3 class="sub-heading"> About Us</h3>
+        <h1 class="heading">Why choose us?</h1>
+        <div class="row">
+            <div class="image">
+                <img src="IMAGES\restorent\r7.jpg" alt="">
+            </div>
+            <div class="content">
+                <h3>Best food in the country</h3>
+                <p>We invite you to visit UrbanBite and discover why our guests keep coming back. Whether
+                    you are here for a casual lunch, a romantic dinner, or a special celebration, we promise to make
+                    your dining experience extraordinary. Come and taste the difference that passion, quality, and
+                    dedication make.
+                </p>
+                <div class="icon-container">
+                    <div class="icons">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Free Delivery</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Easy Payments</span>
+                    </div>
+                    <div class="icons">
+                        <i class="fas fa-headsrt"></i>
+                        <span>24/7</span>
+                    </div>
+                </div>
+                <a href="book.html" class="btn">Book Now</a>
+            </div>
+        </div>
+    </section>
+    <!-- about end -->
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Links</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>home</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>dishes</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>about</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>menu</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>review</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>order</a>
+            </div>
+            <div class="box">
+                <h3>Our Services</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>Roasted turkey</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Southern Fried Chicken</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Lobster</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>diagosis</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crayfish as food</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crab cake</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"><i class="fas fa-phone"></i>+country code 1234567890</a>
+                <a href="#"><i class="fas fa-phone"></i>+country code 0987654321</a>
+                <a href="#"><i class="fas fa-envelope"></i>xyz@gmail.com </a>
+                <a href="#"><i class="fas fa-map-maker-alt"></i>city,country - pin code</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"> <i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"> <i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"> <i class="fab fa-instagram"></i>instagram</a>
+            </div>
+
+        </div>
+        <div class="credit">created by <span>User name</span></div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="static\script.js"></script>
+</body>
+
+</html>

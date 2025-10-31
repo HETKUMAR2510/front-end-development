@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- header section  -->
+    <header class="header">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i>UrbanBite</a>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a class="active" href="review.html">Review</a>
+            <a href="order.html">order</a>
+            <a href="book.html">book</a>
+            <a href="donate.html">donate</a>
+            <button id='login-btn' onclick="popup('login-popup')">Login</button>
+                        <button id='register-btn' onclick="popup('register-popup')">register</button>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            
+            <a href="#" class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"  href="mycart.html"><sup></sup></a>
+
+        </div>
+    </header>
+    <div class="popup-container" id="login-popup">
+        <div class="popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER LOGIN</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('login-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form id="form" method="POST" action="login_register.html">
+                <div>
+                    <input type="text" placeholder="E-mail or Username" class="int-text" name="email_username">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+                <button type="submit" id="login-btn" name="login">LOGIN</button>
+            </form>
+        </div>
+    </div>
+    <!-- reg -->
+    <div class="popup-container" id="register-popup">
+        <div class="register popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER REGISTRATION</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('register-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form id="form" method="POST" action="login_register.html">
+                <div>
+                    <input type="text" placeholder="Enter Full_name" class="int-text" name="full_name">
+                </div>
+                <div>
+                    <input type="text" placeholder="Username" class="int-text" name="username">
+                </div>
+                <div>
+                    <input type="email" placeholder="E-mail" class="int-text" name="email">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+
+                <button type="submit" id="register-btn" name="register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <!-- header section  end-->
+    <!-- search form-->
+    <form action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+    <!-- search form end-->
+    <!-- home page-->
+    <section class="home" id="home">
+        <div class="swiper mySwiper home-slider">
+            <div class="swiper-wrapper wrapper">
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special dates</span>
+                        <h3>make perfect for you</h3>
+                        <p>
+                        Restaurant exceeded all my expectations. From the moment I walked in, the staff made me feel
+                        welcome and at home. The Chicken Tikka Masala was a highlight, bursting with rich flavors and
+                        tender chicken. The presentation was beautiful, and the portion sizes were generous.</p>
+                        <a href="#review" class="btn">More</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\peoples\vip1.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special lunch</span>
+                        <h3>henery j</h3>
+                        <p>I had an amazing dining experience at Restaurant. The ambiance was cozy and inviting, the service
+                        was impeccable, and the food was absolutely delicious. The Chicken Tikka Masala was the best
+                        I've ever had—perfectly spiced and incredibly flavorful.</p>
+                        <a href="#review" class="btn">More</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\peoples\vip2.jpeg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our speshel breakfast</span>
+                        <h3>james M</h3>
+                        <p>I had an amazing dining experience at Restaurant. The ambiance was cozy and inviting, the service
+                        was impeccable, and the food was absolutely delicious. The Chicken Tikka Masala was the best
+                        I've ever had—perfectly spiced and incredibly flavorful.</p>
+                        <a href="#review" class="btn">More</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\peoples\vip3.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!-- end home-page  -->
+    <!-- review  -->
+    <section class="review" id="review">
+        <h3 class="sub-heading">customer's review</h3>
+        <h1 class="heading">What they say</h1>
+        <div class="swiper mySwiper review-slider">
+            <div class="swiper-wrapper wrapper">
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="IMAGES\peoples\p1.jpg" alt="">
+                        <div class="user-info">
+                            <h3>John deo</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Restaurant exceeded all my expectations. From the moment I walked in, the staff made me feel
+                        welcome and at home. The Chicken Tikka Masala was a highlight, bursting with rich flavors and
+                        tender chicken. The presentation was beautiful, and the portion sizes were generous. I also
+                        appreciated the wide selection of vegetarian options. I will definitely be coming back!</p>
+                </div>
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="IMAGES\peoples\p2.jpg" alt="">
+                        <div class="user-info">
+                            <h3>James P </h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>I had an amazing dining experience at Restaurant. The ambiance was cozy and inviting, the service
+                        was impeccable, and the food was absolutely delicious. The Chicken Tikka Masala was the best
+                        I've ever had—perfectly spiced and incredibly flavorful. The dessert selection was also
+                        delightful, with the chocolate lava cake being a standout.I will definitely be coming back!</p>
+
+                </div>
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="IMAGES\peoples\p3.jpg" alt="">
+                        <div class="user-info">
+                            <h3>Sophia L</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>I celebrated my birthday at Restaurant and couldn't have asked for a better experience. The decor
+                        is elegant, and the atmosphere is perfect for a special occasion. The Chicken Tikka Masala was
+                        simply divine, and every dish we ordered was cooked to perfection. The staff went above and
+                        beyond to ensure our evening was perfect. Thank you for making my birthday</p>
+
+                </div>
+                <div class="swiper-slide slide">
+                    <i class="fas fa-quote-right"></i>
+                    <div class="user">
+                        <img src="IMAGES\peoples\p4.jpg" alt="">
+                        <div class="user-info">
+                            <h3>Isabella M</h3>
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p>Dining at Restaurant was an absolute pleasure. The menu offers a fantastic variety of dishes,
+                        everything we tried was outstanding. The Chicken Tikka Masala stood out as my favorite—creamy,
+                        rich. The service was prompt and friendly, and the overall experience was
+                        top-notch. I highly recommend this restaurant to anyone looking for great food and a welcoming
+                        atmosphere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- review end -->
+
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Links</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>home</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>dishes</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>about</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>menu</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>review</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>order</a>
+            </div>
+            <div class="box">
+                <h3>Our Services</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>Roasted turkey</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Southern Fried Chicken</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Lobster</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>diagosis</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crayfish as food</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crab cake</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"><i class="fas fa-phone"></i>+country code 1234567890</a>
+                <a href="#"><i class="fas fa-phone"></i>+country code 0987654321</a>
+                <a href="#"><i class="fas fa-envelope"></i>xyz@gmail.com </a>
+                <a href="#"><i class="fas fa-map-maker-alt"></i>city,country - pin code</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"> <i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"> <i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"> <i class="fab fa-instagram"></i>instagram</a>
+            </div>
+
+        </div>
+        <div class="credit">created by <span>User name</span></div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

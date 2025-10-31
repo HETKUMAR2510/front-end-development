@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+    <!-- header section  -->
+   <header class="header">
+        <a href="#home" class="logo"><i class="fa-solid fa-utensils"></i> UrbanBite</a>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="dishes.html">Dishes</a>
+            <a href="about.html">About</a>
+            <a href="menu.html">Menu</a>
+            <a href="review.html">Review</a>
+            <a href="order.html">order</a>
+            <a href="book.html">book</a>
+            <a class="active" href="donate.html">donate</a>
+            <button id='login-btn' onclick="popup('login-popup')">Login</button>
+                        <button id='register-btn' onclick="popup('register-popup')">register</button>
+        </nav>
+        <div class="icons">
+            <i class="fas fa-bars" id="menu-bars"></i>
+            <i class="fas fa-search" id="search-icon"></i>
+            
+            <a href="#" class="fas fa-heart"></a>
+            <a class="fas fa-shopping-cart"  href="mycart.html"><sup></sup></a>
+
+        </div>
+    </header>
+    <div class="popup-container" id="login-popup">
+        <div class="popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER LOGIN</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('login-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="E-mail or Username" class="int-text" name="email_username">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+                <button type="submit" id="login-btn" name="login">LOGIN</button>
+            </form>
+        </div>
+    </div>
+    <!-- reg -->
+    <div class="popup-container" id="register-popup">
+        <div class="register popup">
+            <div id="heading">
+                <h2>
+                    <span id="spam-heading">USER REGISTRATION</span>
+                </h2>
+                <h2>
+                    <i onclick="popup('register-popup')" class="fas fa-times"></i>
+                </h2>
+            </div>
+            <form >
+                <div>
+                    <input type="text" placeholder="Enter Full_name" class="int-text" name="full_name">
+                </div>
+                <div>
+                    <input type="text" placeholder="Username" class="int-text" name="username">
+                </div>
+                <div>
+                    <input type="email" placeholder="E-mail" class="int-text" name="email">
+                </div>
+                <div>
+                    <input type="password" placeholder="password" class="int-text" name="password">
+                </div>
+
+                <button type="submit" id="register-btn" name="register">REGISTER</button>
+            </form>
+        </div>
+    </div>
+    <!-- header section  end-->
+    <!-- search form-->
+    <form style="width: 100%;" action="" id="search-form">
+        <input type="search" placeholder="Search here..." name="" id="search-box">
+        <label for="search-box" class="fas fa-search"></label>
+        <i class="fas fa-times" id="close"></i>
+    </form>
+    <!-- search form end-->
+    <!-- home page-->
+    <section class="home" id="home">
+        <div class="swiper mySwiper home-slider">
+            <div class="swiper-wrapper wrapper">
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special dinner</span>
+                        <h3>Beef Wellington</h3>
+                        <p>Indulge in our exquisite Beef Wellington, featuring tender beef fillet coated with mushroom
+                            duxelles, wrapped in flaky puff pastry, and baked to perfection. Served with rich red wine
+                            jus and seasonal vegetables for a luxurious dining experience.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES/restorent/h1.jpeg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our special lunch</span>
+                        <h3>Ploughman's</h3>
+                        <p>Treat yourself to our authentic Ploughman's Lunch, a delightful assortment of aged cheddar,
+                            crusty bread, pickles, apples, and your choice of cold cuts or pâté. Perfect for a
+                            satisfying lunch or light dinner.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\lunch\Ploughman's Lunch.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-slide slide">
+                    <div class="content">
+                        <span>Our speshel breakfast</span>
+                        <h3>sausages</h3>
+                        <p>Savor our delectable sausages, crafted with premium cuts of meat and seasoned to perfection.
+                            Whether served as a hearty breakfast with eggs and toast or in a comforting dinner
+                            casserole, our sausages promise pure satisfaction.</p>
+                        <a href="#" class="btn">Order Now</a>
+                    </div>
+                    <div class="image">
+                        <img src="IMAGES\Breakfast\sausages.jpg" alt="">
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+    <!-- end home-page  -->
+    <!-- dish  -->
+    <!-- order  -->
+    <section class="order" id="order">
+        <h3 class="sub-heading">Donate Now</h3>
+        <h1 class="heading">don't waste food</h1>
+        <form action="">
+            <div class="inputbox">
+                <div class="input">
+                    <span>Your name</span>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+                <div class="input">
+                    <span>Your number</span>
+                    <input type="number" placeholder="Enter your number">
+                </div>
+            </div>
+            <div class="inputbox">
+                <div class="input">
+                    <span>Pick up location</span>
+                    <input type="location" placeholder="pick up location">
+                </div>
+            </div>
+            <div class="inputbox">
+                <div class="input">
+                    <span>how many items</span>
+                    <input type="number" placeholder="how many items">
+                </div>
+                <div class="input">
+                    <span>date and time</span>
+                    <input type="datetime-local">
+                </div>
+            </div>
+            <div class="inputbox">
+
+                <div class="input">
+                    <span>your message</span>
+                    <textarea name="" placeholder="enter your message" id="" cols="30" rows="30"></textarea>
+                </div>
+            </div>
+            <!-- <input type="submit" value="Order now"> -->
+            <a href="#" class="btn">Donate</a>
+        </form>
+        </div>
+    </section>
+    <!-- order end -->
+
+
+
+
+
+
+
+
+
+
+    <footer class="footer">
+        <div class="box-container">
+            <div class="box">
+                <h3>Links</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>home</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>dishes</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>about</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>menu</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>review</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>order</a>
+            </div>
+            <div class="box">
+                <h3>Our Services</h3>
+                <a href="#"><i class="fas fa-chevron-right"></i>Roasted turkey</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Southern Fried Chicken</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Lobster</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>diagosis</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crayfish as food</a>
+                <a href="#"><i class="fas fa-chevron-right"></i>Crab cake</a>
+            </div>
+            <div class="box">
+                <h3>contact info</h3>
+                <a href="#"><i class="fas fa-phone"></i>+country code 1234567890</a>
+                <a href="#"><i class="fas fa-phone"></i>+country code 0987654321</a>
+                <a href="#"><i class="fas fa-envelope"></i>xyz@gmail.com </a>
+                <a href="#"><i class="fas fa-map-maker-alt"></i>city,country - pin code</a>
+            </div>
+            <div class="box">
+                <h3>follow us</h3>
+                <a href="#"> <i class="fab fa-facebook-f"></i> facebook</a>
+                <a href="#"> <i class="fab fa-twitter"></i>twitter</a>
+                <a href="#"> <i class="fab fa-instagram"></i>instagram</a>
+            </div>
+
+        </div>
+        <div class="credit">created by <span>User name</span></div>
+    </footer>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
